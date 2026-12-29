@@ -1,0 +1,495 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AGDYREDJO AUDIO — Speaker Bookshelf Aktif &amp; AR Tone Web DSP</title>
+  <meta
+    name="description"
+    content="Studio audio independen AGDYREDJO AUDIO. Speaker bookshelf aktif 2-way 4 inci dengan kontrol EQ 10-band dan DSP berbasis Web Bluetooth melalui AR Tone."
+  />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="icon" href="foto/icon/icon2.png">
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <header class="navbar">
+    <div class="container nav-inner" id="navInner">
+      <a href="#beranda" class="brand" aria-label="AGDYREDJO AUDIO">
+        <svg class="ara-logo" xmlns="http://www.w3.org/2000/svg" viewBox="140 215 720 570" role="img" aria-label="Logo ARA">
+            <defs>
+              <linearGradient id="araGrad" gradientUnits="userSpaceOnUse" x1="280" y1="240" x2="760" y2="720">
+                <stop offset="0%" stop-color="#00D8FF"/>
+                <stop offset="50%" stop-color="#00A8E8"/>
+                <stop offset="100%" stop-color="#007BC0"/>
+              </linearGradient>
+            </defs>
+
+            <g fill="url(#araGrad)">
+              <!-- Titik kapsul kiri -->
+              <rect x="166" y="483.5" width="45" height="33" rx="16.5" ry="16.5"/>
+
+              <!-- Bar kiri + huruf A pertama + huruf R -->
+              <path fill-rule="evenodd" d="
+                M 231.5 439.5
+                A 16.5 16.5 0 0 1 264.5 439.5
+                L 264.5 468
+                A 19.5 25.5 0 0 0 303.5 468
+                L 303.5 375.5
+                A 52.5 52.5 0 0 1 408.5 375.5
+                L 408.5 468
+                A 19.5 25.5 0 0 0 447.5 468
+                L 447.5 292.5
+                A 52.5 52.5 0 0 1 552.5 292.5
+                L 552.5 444
+                C 552.5 476 531 491 508 499
+                C 531 508 552.5 538 552.5 580
+                L 552.5 743.5
+                A 16.5 16.5 0 0 1 519.5 743.5
+                L 519.5 580
+                C 519.5 542 503 516 480.5 516
+                L 480.5 743.5
+                A 16.5 16.5 0 0 1 447.5 743.5
+                L 447.5 532
+                A 19.5 25.5 0 0 0 408.5 532
+                L 408.5 651.5
+                A 16.5 16.5 0 0 1 375.5 651.5
+                L 375.5 516.5
+                L 336.5 516.5
+                L 336.5 651.5
+                A 16.5 16.5 0 0 1 303.5 651.5
+                L 303.5 532
+                A 19.5 25.5 0 0 0 264.5 532
+                L 264.5 560.5
+                A 16.5 16.5 0 0 1 231.5 560.5
+                Z
+                M 336.5 483.5
+                L 336.5 375.5
+                A 19.5 19.5 0 0 1 375.5 375.5
+                L 375.5 483.5
+                Z
+                M 480.5 479.5
+                L 480.5 292.5
+                A 19.5 19.5 0 0 1 519.5 292.5
+                L 519.5 440
+                C 519.5 460 503 479.5 485 479.5
+                Z
+              "/>
+
+              <!-- Huruf A kedua + bar kanan -->
+              <path fill-rule="evenodd" d="
+                M 591.5 375.5
+                A 52.5 52.5 0 0 1 696.5 375.5
+                L 696.5 468
+                A 19.5 25.5 0 0 0 735.5 468
+                L 735.5 439.5
+                A 16.5 16.5 0 0 1 768.5 439.5
+                L 768.5 560.5
+                A 16.5 16.5 0 0 1 735.5 560.5
+                L 735.5 532
+                A 19.5 25.5 0 0 0 696.5 532
+                L 696.5 651.5
+                A 16.5 16.5 0 0 1 663.5 651.5
+                L 663.5 516.5
+                L 624.5 516.5
+                L 624.5 651.5
+                A 16.5 16.5 0 0 1 591.5 651.5
+                L 591.5 544
+                A 39.5 44 0 0 0 552 500
+                A 39.5 44 0 0 0 591.5 456
+                Z
+                M 624.5 483.5
+                L 624.5 375.5
+                A 19.5 19.5 0 0 1 663.5 375.5
+                L 663.5 483.5
+                Z
+              "/>
+
+              <!-- Titik kapsul kanan -->
+              <rect x="789" y="483.5" width="45" height="33" rx="16.5" ry="16.5"/>
+            </g>
+          </svg>
+        <span>AGDYREDJO AUDIO</span>
+      </a>
+
+      <button class="nav-toggle" id="navToggle" type="button" aria-label="Buka menu navigasi" aria-expanded="false">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <line x1="3" y1="6" x2="21" y2="6"/>
+          <line x1="3" y1="12" x2="21" y2="12"/>
+          <line x1="3" y1="18" x2="21" y2="18"/>
+        </svg>
+      </button>
+
+      <ul class="nav-links">
+        <li><a href="#produk">Produk</a></li>
+        <li><a href="#ar-tone">AR Tone</a></li>
+        <li><a href="#kontak">Kontak</a></li>
+      </ul>
+
+      <!-- Ganti 628XXXXXXXXXX dengan nomor WhatsApp aktif -->
+      <a
+        href="https://wa.me/628XXXXXXXXXX?text=Halo%20AGDYREDJO%20AUDIO%2C%20saya%20ingin%20tanya%20info%20unit."
+        target="_blank"
+        rel="noopener noreferrer"
+        class="nav-cta"
+      >Hubungi Kami</a>
+    </div>
+  </header>
+
+  <!-- HERO DENGAN FOTO GEDUNG -->
+  <section class="hero" id="beranda">
+    <!-- Simpan foto gedung dengan nama gedung-agdyredjo.jpg di folder yang sama -->
+    <img
+      src="foto/bg/bg2.jpeg"
+      alt="Gedung AGDYREDJO AUDIO"
+      class="hero-bg"
+    />
+    <div class="hero-overlay"></div>
+
+    <div class="container">
+      <div class="hero-content">
+        <span class="hero-badge">Independent Audio Studio</span>
+        <h1>Suara Presisi.<br />Kontrol Tanpa Batas.</h1>
+        <p>
+          Speaker bookshelf aktif 2-way 4 inci dengan pengaturan DSP terintegrasi
+          yang bisa diatur langsung dari browser lewat Web Bluetooth.
+        </p>
+        <div class="hero-actions">
+          <!-- Ganti href dengan URL GitHub Pages aplikasi AR Tone kamu -->
+          <a href="https://agdyredjo.github.io/AR-Tone/" target="_blank" rel="noopener noreferrer" class="btn btn-primary">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+              <polyline points="6.5 6.5 17.5 17.5 12 23 12 1 17.5 6.5 6.5 17.5"/>
+            </svg>
+            Buka AR Tone
+          </a>
+          <a href="#produk" class="btn btn-outline">Info Unit</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="wood-divider"></div>
+
+  <!-- PRODUK -->
+  <section class="product-section" id="produk">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Seri Pertama</span>
+        <h2>Bookshelf Aktif 2-Way 4 Inci</h2>
+        <p>
+          Dirancang untuk meja kerja dan ruang dengar pribadi dengan karakter vokal natural,
+          respons seimbang, dan pengoperasian yang simpel.
+        </p>
+      </div>
+
+      <div class="product-grid">
+        <div class="product-visual">
+          <span class="status-chip">Prototype / Limited Run</span>
+          <!-- Opsional: tambahkan foto speaker dengan nama speaker-prototipe.jpg -->
+          <img
+            src="speaker-prototipe.jpg"
+            alt="Prototipe speaker bookshelf aktif 2-way 4 inci AGDYREDJO AUDIO"
+            onerror="this.style.display='none'; document.getElementById('speakerFallback').style.display='flex';"
+          />
+          <div class="speaker-fallback" id="speakerFallback">
+            <svg width="160" height="120" viewBox="0 0 160 120" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <rect x="24" y="14" width="52" height="92" rx="6" stroke="#C89260" stroke-width="2.5" fill="#181F26"/>
+              <circle cx="50" cy="36" r="10" stroke="#28C2D8" stroke-width="2"/>
+              <circle cx="50" cy="36" r="3" fill="#28C2D8"/>
+              <circle cx="50" cy="76" r="18" stroke="#C89260" stroke-width="2"/>
+              <circle cx="50" cy="76" r="6" fill="#0D1115" stroke="#28C2D8" stroke-width="1.5"/>
+
+              <rect x="86" y="14" width="52" height="92" rx="6" stroke="#C89260" stroke-width="2.5" fill="#181F26"/>
+              <circle cx="112" cy="36" r="10" stroke="#28C2D8" stroke-width="2"/>
+              <circle cx="112" cy="36" r="3" fill="#28C2D8"/>
+              <circle cx="112" cy="76" r="18" stroke="#C89260" stroke-width="2"/>
+              <circle cx="112" cy="76" r="6" fill="#0D1115" stroke="#28C2D8" stroke-width="1.5"/>
+            </svg>
+            <span>Tambahkan <strong>speaker-prototipe.jpg</strong> di folder proyek untuk menampilkan foto unit.</span>
+          </div>
+        </div>
+
+        <div class="feature-list">
+          <div class="feature-card">
+            <div class="feature-icon" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M2 12h2M6 8v8M10 4v16M14 9v6M18 6v12M22 12h-1"/>
+              </svg>
+            </div>
+            <div>
+              <h3>Vokal Jernih</h3>
+              <p>Tuning 2-way presisi agar artikulasi vokal dan detail instrumen terdengar rapi dan tidak melelahkan telinga.</p>
+            </div>
+          </div>
+
+          <div class="feature-card">
+            <div class="feature-icon" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <rect x="4" y="4" width="16" height="16" rx="2"/>
+                <rect x="9" y="9" width="6" height="6"/>
+                <path d="M9 1v3M15 1v3M9 20v3M15 20v3M20 9h3M20 14h3M1 9h3M1 14h3"/>
+              </svg>
+            </div>
+            <div>
+              <h3>DSP Terintegrasi</h3>
+              <p>Pemrosesan audio digital EQ 10-band langsung di dalam sistem sehingga karakter suara bisa disesuaikan ke ruanganmu.</p>
+            </div>
+          </div>
+
+          <div class="feature-card">
+            <div class="feature-icon" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M12 22v-5M9 8V2M15 8V2M18 8v5a4 4 0 0 1-4 4h-4a4 4 0 0 1-4-4V8Z"/>
+              </svg>
+            </div>
+            <div>
+              <h3>Praktis Tinggal Colok</h3>
+              <p>Amplifier internal sudah terpasang—tanpa perangkat tambahan yang memenuhi meja kerja.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- AR TONE SHOWCASE (INTERAKTIF) -->
+  <section class="artone-section" id="ar-tone">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Web Bluetooth Control</span>
+        <h2>AR Tone Web DSP</h2>
+        <p>
+          Coba simulasi EQ 10-band di bawah ini. Saat terhubung ke unit asli, semua perubahan langsung bekerja dari browser tanpa instalasi aplikasi.
+        </p>
+      </div>
+
+      <div class="artone-shell">
+        <div class="artone-topbar">
+          <div class="artone-title">AR Tone — Pratinjau Equalizer</div>
+          <div class="bt-pill">
+            <span class="bt-dot"></span>
+            Siap untuk Web Bluetooth
+          </div>
+        </div>
+
+        <div class="artone-body">
+          <div class="eq-panel">
+            <div class="eq-bands" id="eqBands"></div>
+            <div class="preset-row" id="presetRow">
+              <button type="button" class="preset-btn active" data-preset="flat">Flat</button>
+              <button type="button" class="preset-btn" data-preset="vocal">Vokal</button>
+              <button type="button" class="preset-btn" data-preset="bass">Bass Boost</button>
+              <button type="button" class="preset-btn" data-preset="acoustic">Acoustic</button>
+            </div>
+          </div>
+
+          <div class="curve-panel">
+            <div class="curve-box">
+              <svg viewBox="0 0 400 180" preserveAspectRatio="none" aria-label="Kurva respons EQ 10-band">
+                <defs>
+                  <linearGradient id="eqFill" x1="0" y1="0" x2="0" y2="1">
+                    <stop offset="0%" stop-color="#28C2D8" stop-opacity="0.34"/>
+                    <stop offset="100%" stop-color="#28C2D8" stop-opacity="0"/>
+                  </linearGradient>
+                </defs>
+                <line x1="0" y1="90" x2="400" y2="90" stroke="rgba(255,255,255,0.14)" stroke-dasharray="4 4"/>
+                <path id="eqArea" fill="url(#eqFill)" d="" />
+                <path id="eqLine" fill="none" stroke="#28C2D8" stroke-width="2.6" stroke-linecap="round" d="" />
+              </svg>
+            </div>
+
+            <!-- Ganti href dengan URL GitHub Pages aplikasi AR Tone kamu -->
+            <a href="https://agdyredjo.github.io/AR-Tone/" target="_blank" rel="noopener noreferrer" class="btn btn-primary" style="width:100%;">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+                <polyline points="6.5 6.5 17.5 17.5 12 23 12 1 17.5 6.5 6.5 17.5"/>
+              </svg>
+              Buka Aplikasi AR Tone
+            </a>
+          </div>
+        </div>
+
+        <p class="artone-note">
+          Disarankan menggunakan browser berbasis Chromium (Chrome / Edge) agar fitur Web Bluetooth berjalan optimal.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER: ALAMAT & MEDIA SOSIAL -->
+  <footer id="kontak">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="#beranda" class="brand">
+            <svg class="ara-logo" xmlns="http://www.w3.org/2000/svg" viewBox="140 215 720 570" role="img" aria-label="Logo ARA">
+              <defs>
+                <linearGradient id="araGrad" gradientUnits="userSpaceOnUse" x1="280" y1="240" x2="760" y2="720">
+                  <stop offset="0%" stop-color="#00D8FF"/>
+                  <stop offset="50%" stop-color="#00A8E8"/>
+                  <stop offset="100%" stop-color="#007BC0"/>
+                </linearGradient>
+              </defs>
+
+              <g fill="url(#araGrad)">
+                <!-- Titik kapsul kiri -->
+                <rect x="166" y="483.5" width="45" height="33" rx="16.5" ry="16.5"/>
+
+                <!-- Bar kiri + huruf A pertama + huruf R -->
+                <path fill-rule="evenodd" d="
+                  M 231.5 439.5
+                  A 16.5 16.5 0 0 1 264.5 439.5
+                  L 264.5 468
+                  A 19.5 25.5 0 0 0 303.5 468
+                  L 303.5 375.5
+                  A 52.5 52.5 0 0 1 408.5 375.5
+                  L 408.5 468
+                  A 19.5 25.5 0 0 0 447.5 468
+                  L 447.5 292.5
+                  A 52.5 52.5 0 0 1 552.5 292.5
+                  L 552.5 444
+                  C 552.5 476 531 491 508 499
+                  C 531 508 552.5 538 552.5 580
+                  L 552.5 743.5
+                  A 16.5 16.5 0 0 1 519.5 743.5
+                  L 519.5 580
+                  C 519.5 542 503 516 480.5 516
+                  L 480.5 743.5
+                  A 16.5 16.5 0 0 1 447.5 743.5
+                  L 447.5 532
+                  A 19.5 25.5 0 0 0 408.5 532
+                  L 408.5 651.5
+                  A 16.5 16.5 0 0 1 375.5 651.5
+                  L 375.5 516.5
+                  L 336.5 516.5
+                  L 336.5 651.5
+                  A 16.5 16.5 0 0 1 303.5 651.5
+                  L 303.5 532
+                  A 19.5 25.5 0 0 0 264.5 532
+                  L 264.5 560.5
+                  A 16.5 16.5 0 0 1 231.5 560.5
+                  Z
+                  M 336.5 483.5
+                  L 336.5 375.5
+                  A 19.5 19.5 0 0 1 375.5 375.5
+                  L 375.5 483.5
+                  Z
+                  M 480.5 479.5
+                  L 480.5 292.5
+                  A 19.5 19.5 0 0 1 519.5 292.5
+                  L 519.5 440
+                  C 519.5 460 503 479.5 485 479.5
+                  Z
+                "/>
+
+                <!-- Huruf A kedua + bar kanan -->
+                <path fill-rule="evenodd" d="
+                  M 591.5 375.5
+                  A 52.5 52.5 0 0 1 696.5 375.5
+                  L 696.5 468
+                  A 19.5 25.5 0 0 0 735.5 468
+                  L 735.5 439.5
+                  A 16.5 16.5 0 0 1 768.5 439.5
+                  L 768.5 560.5
+                  A 16.5 16.5 0 0 1 735.5 560.5
+                  L 735.5 532
+                  A 19.5 25.5 0 0 0 696.5 532
+                  L 696.5 651.5
+                  A 16.5 16.5 0 0 1 663.5 651.5
+                  L 663.5 516.5
+                  L 624.5 516.5
+                  L 624.5 651.5
+                  A 16.5 16.5 0 0 1 591.5 651.5
+                  L 591.5 544
+                  A 39.5 44 0 0 0 552 500
+                  A 39.5 44 0 0 0 591.5 456
+                  Z
+                  M 624.5 483.5
+                  L 624.5 375.5
+                  A 19.5 19.5 0 0 1 663.5 375.5
+                  L 663.5 483.5
+                  Z
+                "/>
+
+                <!-- Titik kapsul kanan -->
+                <rect x="789" y="483.5" width="45" height="33" rx="16.5" ry="16.5"/>
+              </g>
+            </svg>
+            <span>AGDYREDJO AUDIO</span>
+          </a>
+          <p>
+            Suara presisi, kontrol tanpa batas. Eksplorasi speaker bookshelf aktif dan
+            kendali audio berbasis web untuk pengalaman mendengarkan yang praktis.
+          </p>
+        </div>
+
+        <div class="footer-col">
+          <h4>Alamat Studio &amp; Workshop</h4>
+          <address class="footer-address">
+            <!-- Ganti dengan alamat lengkap milikmu -->
+            [Nama Jalan / Dusun, RT/RW]<br />
+            [Kecamatan, Kabupaten / Kota]<br />
+            [Provinsi, Kode Pos] — Indonesia<br />
+            Email: <a href="mailto:halo@domainkamu.com">halo@domainkamu.com</a><br />
+            WhatsApp: <a href="https://wa.me/628XXXXXXXXXX" target="_blank" rel="noopener noreferrer">+62 8XX-XXXX-XXXX</a>
+          </address>
+        </div>
+
+        <div class="footer-col">
+          <h4>Media Sosial</h4>
+          <div class="social-row">
+            <!-- Ganti semua URL href sesuai akun resmimu -->
+            <a href="https://instagram.com/USERNAME" target="_blank" rel="noopener noreferrer" class="social-link" aria-label="Instagram AGDYREDJO AUDIO">
+              <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <rect x="2" y="2" width="20" height="20" rx="5"/>
+                <circle cx="12" cy="12" r="4"/>
+                <circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/>
+              </svg>
+            </a>
+
+            <a href="https://youtube.com/@USERNAME" target="_blank" rel="noopener noreferrer" class="social-link" aria-label="YouTube AGDYREDJO AUDIO">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <rect x="2" y="5" width="20" height="14" rx="4"/>
+                <polygon points="10 9 16 12 10 15 10 9" fill="currentColor" stroke="none"/>
+              </svg>
+            </a>
+
+            <a href="https://tiktok.com/@USERNAME" target="_blank" rel="noopener noreferrer" class="social-link" aria-label="TikTok AGDYREDJO AUDIO">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M9 12a4 4 0 1 0 4 4V4a5 5 0 0 0 5 5"/>
+              </svg>
+            </a>
+
+            <a href="https://wa.me/628XXXXXXXXXX" target="_blank" rel="noopener noreferrer" class="social-link" aria-label="WhatsApp AGDYREDJO AUDIO">
+              <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M21 11.5a8.4 8.4 0 0 1-12.5 7.4L3 20.5l1.6-5.2A8.4 8.4 0 1 1 21 11.5z"/>
+              </svg>
+            </a>
+
+            <a href="https://github.com/USERNAME" target="_blank" rel="noopener noreferrer" class="social-link" aria-label="GitHub AGDYREDJO AUDIO">
+              <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/>
+              </svg>
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>&copy; 2026 AGDYREDJO AUDIO. Hak Cipta Dilindungi.</span>
+        <span>Independent Audio Workshop — Indonesia</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js">
+    
+  </script>
+</body>
+</html>
